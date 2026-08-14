@@ -56,6 +56,18 @@ exports.handler = async (event) => {
   const stripeEvent = JSON.parse(event.body);
   console.log('[webhook] Event type:', stripeEvent.type);
 
+  // SHARED-ACCOUNT FILTER: this Stripe account carries EVERY product plus
+  // donations, and this function receives all of it. Only sessions stamped
+  // metadata.product === 'tef-master' (set on the TEF payment link) are ours;
+  // anything else — the captured incident: donation cs_live_a1sQUqDE
+  // ({type: donation}) which THIS function wrongly fulfilled — is acknowledged
+  // with 200 (Stripe stops retrying) and IGNORED.
+  const _md = ((stripeEvent.data && stripeEvent.data.object) || {}).metadata || {};
+  if (stripeEvent.type.indexOf('checkout.session.') === 0 && _md.product !== 'tef-master') {
+    console.log('[webhook] Ignoring foreign session (product=', _md.product, ')');
+    return { statusCode: 200, body: JSON.stringify({ received: true, ignored: 'foreign_session' }) };
+  }
+
   // Only process successful checkout sessions
   if (stripeEvent.type !== 'checkout.session.completed') {
     return { statusCode: 200, body: 'Event ignored' };
