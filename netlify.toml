@@ -9,6 +9,10 @@
   external_node_modules = ["@anthropic-ai/sdk", "resend"]
   node_bundler = "esbuild"
 
+[functions."tutor-chat"]
+  # One short AI call. The function gives up on the AI after 8 seconds.
+  timeout = 15
+
 [functions."generate-results"]
   # Claude AI analysis needs more time
   timeout = 26
@@ -63,6 +67,31 @@
   from = "/about"
   to = "/pages/about.html"
   status = 200
+
+# My Plan clean URL
+[[redirects]]
+  from = "/plan"
+  to = "/pages/plan.html"
+  status = 200
+
+# Server code, tests and database scripts are not web pages. Do not serve them.
+[[redirects]]
+  from = "/server/*"
+  to = "/index.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/index.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/db/*"
+  to = "/index.html"
+  status = 404
+  force = true
 
 # Custom 404
 [[redirects]]

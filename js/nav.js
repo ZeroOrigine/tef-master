@@ -23,6 +23,16 @@ function renderNav(activePage) {
     document.head.appendChild(analyticsScript);
   }
 
+  // A lesson opened from "My Plan" (?plan=<lesson id>): load the small helper that finds it on the page.
+  if (/[?&]plan=/.test(window.location.search) && !document.getElementById('tef-plan-deeplink')) {
+    var p3 = window.location.pathname;
+    var planRoot = p3.indexOf('/pages/') !== -1 ? p3.substring(0, p3.indexOf('/pages/')) + '/' : p3.substring(0, p3.lastIndexOf('/') + 1);
+    var planScript = document.createElement('script');
+    planScript.id = 'tef-plan-deeplink';
+    planScript.src = planRoot + 'js/tutor/deeplink.js?v=1';
+    document.head.appendChild(planScript);
+  }
+
   // Compute site root from URL - works with Netlify pretty URLs, trailing slashes, and local file://
   const path = window.location.pathname;
   let siteRoot;
@@ -37,6 +47,7 @@ function renderNav(activePage) {
 
   const pages = [
     { id: 'home', label: 'Home', href: siteRoot + 'index.html', icon: '🏠' },
+    { id: 'plan', label: 'My Plan', href: siteRoot + 'pages/plan.html', icon: '🗓️' },
     { id: 'diagnostic', label: 'Diagnostic', href: siteRoot + 'pages/diagnostic.html', icon: '🎯' },
     { id: 'grammar', label: 'Grammar', href: siteRoot + 'pages/grammar.html', icon: '📘' },
     { id: 'vocabulary', label: 'Vocabulary', href: siteRoot + 'pages/vocabulary.html', icon: '📗' },
@@ -89,7 +100,7 @@ function renderNav(activePage) {
     var badgeClass = isPremium ? 'pm-badge premium' : 'pm-badge free';
     var badgeText = isPremium ? 'Premium Member' : 'Free Account';
     var actionLink = isPremium
-      ? '<a href="' + siteRoot + 'pages/progress.html" class="pm-link">📊 My Progress</a>'
+      ? '<a href="' + siteRoot + 'pages/plan.html" class="pm-link">🗓️ My Plan</a><a href="' + siteRoot + 'pages/progress.html" class="pm-link">📊 My Progress</a>'
       : '<a href="https://buy.stripe.com/cNi6oI3KEgmEc73fTw6sw02" class="pm-link pm-upgrade">⭐ Upgrade to Premium · $39</a>';
     profileHTML = '<div class="nav-profile">' +
       '<button class="' + btnClass + '" onclick="toggleProfileMenu()" aria-label="Profile menu">' + initial + '</button>' +

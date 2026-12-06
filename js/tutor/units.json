@@ -1,0 +1,3622 @@
+{
+ "schema": 1,
+ "source": "https://tef-master.com",
+ "counts": {
+  "grammarTopics": 17,
+  "vocabThemes": 34,
+  "vocabWords": 811,
+  "readingPassages": 25,
+  "listeningClips": 20,
+  "conversations": 24,
+  "tricks": 70,
+  "diagnosticQuestions": {
+   "a1": 30,
+   "a2": 35,
+   "b1": 40,
+   "b2": 45
+  }
+ },
+ "totals": {
+  "units": 246,
+  "minutes": 954,
+  "skills": 36
+ },
+ "skills": [
+  {
+   "id": "grammar:articles-and-partitive-articles",
+   "section": "grammar",
+   "title": "Articles & Partitive Articles",
+   "level": "a2"
+  },
+  {
+   "id": "grammar:present-tense-le-present",
+   "section": "grammar",
+   "title": "Present Tense (Le Présent)",
+   "level": "a2"
+  },
+  {
+   "id": "grammar:negation-la-negation",
+   "section": "grammar",
+   "title": "Negation (La Négation)",
+   "level": "a2"
+  },
+  {
+   "id": "grammar:passe-compose",
+   "section": "grammar",
+   "title": "Passé Composé",
+   "level": "a2"
+  },
+  {
+   "id": "grammar:imparfait-imperfect-tense",
+   "section": "grammar",
+   "title": "Imparfait (Imperfect Tense)",
+   "level": "a2"
+  },
+  {
+   "id": "grammar:adjective-agreement-and-placement",
+   "section": "grammar",
+   "title": "Adjective Agreement & Placement",
+   "level": "a2"
+  },
+  {
+   "id": "grammar:future-simple-and-conditional-present",
+   "section": "grammar",
+   "title": "Future Simple & Conditional Present",
+   "level": "b1"
+  },
+  {
+   "id": "grammar:object-pronouns-cod-coi-y-en",
+   "section": "grammar",
+   "title": "Object Pronouns (COD, COI, Y, EN)",
+   "level": "b1"
+  },
+  {
+   "id": "grammar:relative-pronouns-qui-que-ou-dont",
+   "section": "grammar",
+   "title": "Relative Pronouns (qui, que, où, dont)",
+   "level": "b1"
+  },
+  {
+   "id": "grammar:comparatives-and-superlatives",
+   "section": "grammar",
+   "title": "Comparatives & Superlatives",
+   "level": "b1"
+  },
+  {
+   "id": "grammar:subjonctif-present-introduction",
+   "section": "grammar",
+   "title": "Subjonctif Présent (Introduction)",
+   "level": "b1"
+  },
+  {
+   "id": "grammar:si-clauses-hypothetical-sentences",
+   "section": "grammar",
+   "title": "Si Clauses (Hypothetical Sentences)",
+   "level": "b2"
+  },
+  {
+   "id": "grammar:plus-que-parfait-pluperfect",
+   "section": "grammar",
+   "title": "Plus-que-parfait (Pluperfect)",
+   "level": "b2"
+  },
+  {
+   "id": "grammar:passive-voice-and-reported-speech",
+   "section": "grammar",
+   "title": "Passive Voice & Reported Speech",
+   "level": "b2"
+  },
+  {
+   "id": "grammar:advanced-subjunctive-and-connectors",
+   "section": "grammar",
+   "title": "Advanced Subjunctive & Connectors",
+   "level": "b2"
+  },
+  {
+   "id": "grammar:essential-linking-words-for-tef-writing-and-spea",
+   "section": "grammar",
+   "title": "Essential Linking Words for TEF Writing & Speaking",
+   "level": "b2"
+  },
+  {
+   "id": "grammar:expressing-nuanced-opinions-tef-speaking-writing",
+   "section": "grammar",
+   "title": "Expressing Nuanced Opinions (TEF Speaking/Writing)",
+   "level": "b2"
+  },
+  {
+   "id": "vocabulary:a2",
+   "section": "vocabulary",
+   "title": "Vocabulary A2",
+   "level": "a2"
+  },
+  {
+   "id": "vocabulary:b1",
+   "section": "vocabulary",
+   "title": "Vocabulary B1",
+   "level": "b1"
+  },
+  {
+   "id": "vocabulary:b2",
+   "section": "vocabulary",
+   "title": "Vocabulary B2",
+   "level": "b2"
+  },
+  {
+   "id": "reading:a2",
+   "section": "reading",
+   "title": "Reading A2",
+   "level": "a2"
+  },
+  {
+   "id": "reading:b1",
+   "section": "reading",
+   "title": "Reading B1",
+   "level": "b1"
+  },
+  {
+   "id": "reading:b2",
+   "section": "reading",
+   "title": "Reading B2",
+   "level": "b2"
+  },
+  {
+   "id": "listening:a2",
+   "section": "listening",
+   "title": "Listening A2",
+   "level": "a2"
+  },
+  {
+   "id": "listening:b1",
+   "section": "listening",
+   "title": "Listening B1",
+   "level": "b1"
+  },
+  {
+   "id": "listening:b2",
+   "section": "listening",
+   "title": "Listening B2",
+   "level": "b2"
+  },
+  {
+   "id": "speaking:a2",
+   "section": "speaking",
+   "title": "Conversations A2",
+   "level": "a2"
+  },
+  {
+   "id": "speaking:b1",
+   "section": "speaking",
+   "title": "Conversations B1",
+   "level": "b1"
+  },
+  {
+   "id": "speaking:b2",
+   "section": "speaking",
+   "title": "Conversations B2",
+   "level": "b2"
+  },
+  {
+   "id": "technique:quick",
+   "section": "technique",
+   "title": "Exam tricks: quick",
+   "level": null
+  },
+  {
+   "id": "technique:grammar",
+   "section": "technique",
+   "title": "Exam tricks: grammar",
+   "level": null
+  },
+  {
+   "id": "technique:vocab",
+   "section": "technique",
+   "title": "Exam tricks: vocab",
+   "level": null
+  },
+  {
+   "id": "technique:reading",
+   "section": "technique",
+   "title": "Exam tricks: reading",
+   "level": null
+  },
+  {
+   "id": "technique:listening",
+   "section": "technique",
+   "title": "Exam tricks: listening",
+   "level": null
+  },
+  {
+   "id": "technique:speaking",
+   "section": "technique",
+   "title": "Exam tricks: speaking",
+   "level": null
+  },
+  {
+   "id": "technique:writing",
+   "section": "technique",
+   "title": "Exam tricks: writing",
+   "level": null
+  }
+ ],
+ "units": [
+  {
+   "id": "grammar-01",
+   "section": "grammar",
+   "skill": "grammar:articles-and-partitive-articles",
+   "level": "a2",
+   "title": "Articles & Partitive Articles",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 0
+   },
+   "order": 0
+  },
+  {
+   "id": "grammar-02",
+   "section": "grammar",
+   "skill": "grammar:present-tense-le-present",
+   "level": "a2",
+   "title": "Present Tense (Le Présent)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 1
+   },
+   "order": 1
+  },
+  {
+   "id": "grammar-03",
+   "section": "grammar",
+   "skill": "grammar:negation-la-negation",
+   "level": "a2",
+   "title": "Negation (La Négation)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 2
+   },
+   "order": 2
+  },
+  {
+   "id": "grammar-04",
+   "section": "grammar",
+   "skill": "grammar:passe-compose",
+   "level": "a2",
+   "title": "Passé Composé",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 3
+   },
+   "order": 3
+  },
+  {
+   "id": "grammar-05",
+   "section": "grammar",
+   "skill": "grammar:imparfait-imperfect-tense",
+   "level": "a2",
+   "title": "Imparfait (Imperfect Tense)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 4
+   },
+   "order": 4
+  },
+  {
+   "id": "grammar-06",
+   "section": "grammar",
+   "skill": "grammar:adjective-agreement-and-placement",
+   "level": "a2",
+   "title": "Adjective Agreement & Placement",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 5
+   },
+   "order": 5
+  },
+  {
+   "id": "grammar-07",
+   "section": "grammar",
+   "skill": "grammar:future-simple-and-conditional-present",
+   "level": "b1",
+   "title": "Future Simple & Conditional Present",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 6
+   },
+   "order": 6
+  },
+  {
+   "id": "grammar-08",
+   "section": "grammar",
+   "skill": "grammar:object-pronouns-cod-coi-y-en",
+   "level": "b1",
+   "title": "Object Pronouns (COD, COI, Y, EN)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 7
+   },
+   "order": 7
+  },
+  {
+   "id": "grammar-09",
+   "section": "grammar",
+   "skill": "grammar:relative-pronouns-qui-que-ou-dont",
+   "level": "b1",
+   "title": "Relative Pronouns (qui, que, où, dont)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 8
+   },
+   "order": 8
+  },
+  {
+   "id": "grammar-10",
+   "section": "grammar",
+   "skill": "grammar:comparatives-and-superlatives",
+   "level": "b1",
+   "title": "Comparatives & Superlatives",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 9
+   },
+   "order": 9
+  },
+  {
+   "id": "grammar-11",
+   "section": "grammar",
+   "skill": "grammar:subjonctif-present-introduction",
+   "level": "b1",
+   "title": "Subjonctif Présent (Introduction)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 10
+   },
+   "order": 10
+  },
+  {
+   "id": "grammar-12",
+   "section": "grammar",
+   "skill": "grammar:si-clauses-hypothetical-sentences",
+   "level": "b2",
+   "title": "Si Clauses (Hypothetical Sentences)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 11
+   },
+   "order": 11
+  },
+  {
+   "id": "grammar-13",
+   "section": "grammar",
+   "skill": "grammar:plus-que-parfait-pluperfect",
+   "level": "b2",
+   "title": "Plus-que-parfait (Pluperfect)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 12
+   },
+   "order": 12
+  },
+  {
+   "id": "grammar-14",
+   "section": "grammar",
+   "skill": "grammar:passive-voice-and-reported-speech",
+   "level": "b2",
+   "title": "Passive Voice & Reported Speech",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 13
+   },
+   "order": 13
+  },
+  {
+   "id": "grammar-15",
+   "section": "grammar",
+   "skill": "grammar:advanced-subjunctive-and-connectors",
+   "level": "b2",
+   "title": "Advanced Subjunctive & Connectors",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 14
+   },
+   "order": 14
+  },
+  {
+   "id": "grammar-16",
+   "section": "grammar",
+   "skill": "grammar:essential-linking-words-for-tef-writing-and-spea",
+   "level": "b2",
+   "title": "Essential Linking Words for TEF Writing & Speaking",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 15
+   },
+   "order": 15
+  },
+  {
+   "id": "grammar-17",
+   "section": "grammar",
+   "skill": "grammar:expressing-nuanced-opinions-tef-speaking-writing",
+   "level": "b2",
+   "title": "Expressing Nuanced Opinions (TEF Speaking/Writing)",
+   "minutes": 6,
+   "page": "/pages/grammar.html",
+   "locator": {
+    "index": 16
+   },
+   "order": 16
+  },
+  {
+   "id": "vocab-daily-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Daily Life & Home (A2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "daily",
+    "level": "a2"
+   },
+   "words": 6,
+   "order": 0
+  },
+  {
+   "id": "vocab-daily-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Daily Life & Home (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "daily",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 1
+  },
+  {
+   "id": "vocab-daily-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Daily Life & Home (B2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "daily",
+    "level": "b2"
+   },
+   "words": 5,
+   "order": 2
+  },
+  {
+   "id": "vocab-work-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Work & Professional Life (A2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "work",
+    "level": "a2"
+   },
+   "words": 5,
+   "order": 3
+  },
+  {
+   "id": "vocab-work-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Work & Professional Life (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "work",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 4
+  },
+  {
+   "id": "vocab-work-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Work & Professional Life (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "work",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 5
+  },
+  {
+   "id": "vocab-health-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Health & Well-being (B1, 13 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "health",
+    "level": "b1"
+   },
+   "words": 13,
+   "order": 6
+  },
+  {
+   "id": "vocab-health-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Health & Well-being (B2, 8 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "health",
+    "level": "b2"
+   },
+   "words": 8,
+   "order": 7
+  },
+  {
+   "id": "vocab-education-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Education & Learning (A2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "education",
+    "level": "a2"
+   },
+   "words": 4,
+   "order": 8
+  },
+  {
+   "id": "vocab-education-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Education & Learning (B1, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "education",
+    "level": "b1"
+   },
+   "words": 10,
+   "order": 9
+  },
+  {
+   "id": "vocab-education-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Education & Learning (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "education",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 10
+  },
+  {
+   "id": "vocab-media-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Media & Communication (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "media",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 11
+  },
+  {
+   "id": "vocab-media-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Media & Communication (B2, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "media",
+    "level": "b2"
+   },
+   "words": 9,
+   "order": 12
+  },
+  {
+   "id": "vocab-environment-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Environment & Nature (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "environment",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 13
+  },
+  {
+   "id": "vocab-environment-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Environment & Nature (B2, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "environment",
+    "level": "b2"
+   },
+   "words": 9,
+   "order": 14
+  },
+  {
+   "id": "vocab-travel-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Travel & Immigration (Canada) (A2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "travel",
+    "level": "a2"
+   },
+   "words": 4,
+   "order": 15
+  },
+  {
+   "id": "vocab-travel-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Travel & Immigration (Canada) (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "travel",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 16
+  },
+  {
+   "id": "vocab-travel-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Travel & Immigration (Canada) (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "travel",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 17
+  },
+  {
+   "id": "vocab-society-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Society & Civic Life (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "society",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 18
+  },
+  {
+   "id": "vocab-society-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Society & Civic Life (B2, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "society",
+    "level": "b2"
+   },
+   "words": 9,
+   "order": 19
+  },
+  {
+   "id": "vocab-tech-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Technology & Innovation (B1, 13 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "tech",
+    "level": "b1"
+   },
+   "words": 13,
+   "order": 20
+  },
+  {
+   "id": "vocab-tech-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Technology & Innovation (B2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "tech",
+    "level": "b2"
+   },
+   "words": 7,
+   "order": 21
+  },
+  {
+   "id": "vocab-opinion-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Expressing Opinions (TEF Speaking & Writing) (B2, 20 words)",
+   "minutes": 8,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "opinion",
+    "level": "b2"
+   },
+   "words": 20,
+   "order": 22
+  },
+  {
+   "id": "vocab-food-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Food, Dining & Cooking (A2, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "food",
+    "level": "a2"
+   },
+   "words": 10,
+   "order": 23
+  },
+  {
+   "id": "vocab-food-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Food, Dining & Cooking (B1, 15 words)",
+   "minutes": 6,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "food",
+    "level": "b1"
+   },
+   "words": 15,
+   "order": 24
+  },
+  {
+   "id": "vocab-shopping-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Shopping & Commerce (A2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "shopping",
+    "level": "a2"
+   },
+   "words": 7,
+   "order": 25
+  },
+  {
+   "id": "vocab-shopping-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Shopping & Commerce (B1, 12 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "shopping",
+    "level": "b1"
+   },
+   "words": 12,
+   "order": 26
+  },
+  {
+   "id": "vocab-shopping-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Shopping & Commerce (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "shopping",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 27
+  },
+  {
+   "id": "vocab-weather-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Weather & Seasons (A2, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "weather",
+    "level": "a2"
+   },
+   "words": 11,
+   "order": 28
+  },
+  {
+   "id": "vocab-weather-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Weather & Seasons (B1, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "weather",
+    "level": "b1"
+   },
+   "words": 10,
+   "order": 29
+  },
+  {
+   "id": "vocab-weather-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Weather & Seasons (B2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "weather",
+    "level": "b2"
+   },
+   "words": 4,
+   "order": 30
+  },
+  {
+   "id": "vocab-family-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Family & Relationships (A2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "family",
+    "level": "a2"
+   },
+   "words": 7,
+   "order": 31
+  },
+  {
+   "id": "vocab-family-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Family & Relationships (B1, 13 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "family",
+    "level": "b1"
+   },
+   "words": 13,
+   "order": 32
+  },
+  {
+   "id": "vocab-family-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Family & Relationships (B2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "family",
+    "level": "b2"
+   },
+   "words": 5,
+   "order": 33
+  },
+  {
+   "id": "vocab-emotions-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Emotions & Feelings (A2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "emotions",
+    "level": "a2"
+   },
+   "words": 5,
+   "order": 34
+  },
+  {
+   "id": "vocab-emotions-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Emotions & Feelings (B1, 13 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "emotions",
+    "level": "b1"
+   },
+   "words": 13,
+   "order": 35
+  },
+  {
+   "id": "vocab-emotions-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Emotions & Feelings (B2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "emotions",
+    "level": "b2"
+   },
+   "words": 7,
+   "order": 36
+  },
+  {
+   "id": "vocab-numbers-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Numbers, Time & Dates (A2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "numbers",
+    "level": "a2"
+   },
+   "words": 5,
+   "order": 37
+  },
+  {
+   "id": "vocab-numbers-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Numbers, Time & Dates (B1, 15 words)",
+   "minutes": 6,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "numbers",
+    "level": "b1"
+   },
+   "words": 15,
+   "order": 38
+  },
+  {
+   "id": "vocab-numbers-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Numbers, Time & Dates (B2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "numbers",
+    "level": "b2"
+   },
+   "words": 5,
+   "order": 39
+  },
+  {
+   "id": "vocab-transport-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Transportation & Getting Around (A2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "transport",
+    "level": "a2"
+   },
+   "words": 5,
+   "order": 40
+  },
+  {
+   "id": "vocab-transport-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Transportation & Getting Around (B1, 16 words)",
+   "minutes": 6,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "transport",
+    "level": "b1"
+   },
+   "words": 16,
+   "order": 41
+  },
+  {
+   "id": "vocab-transport-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Transportation & Getting Around (B2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "transport",
+    "level": "b2"
+   },
+   "words": 4,
+   "order": 42
+  },
+  {
+   "id": "vocab-finance-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Banking & Finance (B1, 19 words)",
+   "minutes": 8,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "finance",
+    "level": "b1"
+   },
+   "words": 19,
+   "order": 43
+  },
+  {
+   "id": "vocab-finance-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Banking & Finance (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "finance",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 44
+  },
+  {
+   "id": "vocab-leisure-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Sports, Leisure & Culture (B1, 20 words)",
+   "minutes": 8,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "leisure",
+    "level": "b1"
+   },
+   "words": 20,
+   "order": 45
+  },
+  {
+   "id": "vocab-leisure-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Sports, Leisure & Culture (B2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "leisure",
+    "level": "b2"
+   },
+   "words": 5,
+   "order": 46
+  },
+  {
+   "id": "vocab-body-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Body & Clothing (A2, 12 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "body",
+    "level": "a2"
+   },
+   "words": 12,
+   "order": 47
+  },
+  {
+   "id": "vocab-body-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Body & Clothing (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "body",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 48
+  },
+  {
+   "id": "vocab-body-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Body & Clothing (B2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "body",
+    "level": "b2"
+   },
+   "words": 7,
+   "order": 49
+  },
+  {
+   "id": "vocab-housing-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Housing & Furniture (A2, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "housing",
+    "level": "a2"
+   },
+   "words": 9,
+   "order": 50
+  },
+  {
+   "id": "vocab-housing-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Housing & Furniture (B1, 12 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "housing",
+    "level": "b1"
+   },
+   "words": 12,
+   "order": 51
+  },
+  {
+   "id": "vocab-housing-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Housing & Furniture (B2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "housing",
+    "level": "b2"
+   },
+   "words": 4,
+   "order": 52
+  },
+  {
+   "id": "vocab-nature-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Nature & Animals (A2, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "nature",
+    "level": "a2"
+   },
+   "words": 11,
+   "order": 53
+  },
+  {
+   "id": "vocab-nature-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Nature & Animals (B1, 8 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "nature",
+    "level": "b1"
+   },
+   "words": 8,
+   "order": 54
+  },
+  {
+   "id": "vocab-nature-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Nature & Animals (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "nature",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 55
+  },
+  {
+   "id": "vocab-city-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "City & Directions (A2, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "city",
+    "level": "a2"
+   },
+   "words": 10,
+   "order": 56
+  },
+  {
+   "id": "vocab-city-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "City & Directions (B1, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "city",
+    "level": "b1"
+   },
+   "words": 9,
+   "order": 57
+  },
+  {
+   "id": "vocab-city-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "City & Directions (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "city",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 58
+  },
+  {
+   "id": "vocab-communication-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Communication & Phone (A2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "communication",
+    "level": "a2"
+   },
+   "words": 7,
+   "order": 59
+  },
+  {
+   "id": "vocab-communication-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Communication & Phone (B1, 14 words)",
+   "minutes": 6,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "communication",
+    "level": "b1"
+   },
+   "words": 14,
+   "order": 60
+  },
+  {
+   "id": "vocab-communication-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Communication & Phone (B2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "communication",
+    "level": "b2"
+   },
+   "words": 4,
+   "order": 61
+  },
+  {
+   "id": "vocab-canada-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Canadian Life & Immigration (A2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "canada",
+    "level": "a2"
+   },
+   "words": 6,
+   "order": 62
+  },
+  {
+   "id": "vocab-canada-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Canadian Life & Immigration (B1, 13 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "canada",
+    "level": "b1"
+   },
+   "words": 13,
+   "order": 63
+  },
+  {
+   "id": "vocab-canada-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Canadian Life & Immigration (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "canada",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 64
+  },
+  {
+   "id": "vocab-admin-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Banking & Administration (B1, 18 words)",
+   "minutes": 7,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "admin",
+    "level": "b1"
+   },
+   "words": 18,
+   "order": 65
+  },
+  {
+   "id": "vocab-admin-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Banking & Administration (B2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "admin",
+    "level": "b2"
+   },
+   "words": 7,
+   "order": 66
+  },
+  {
+   "id": "vocab-sports-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Sports & Fitness (A2, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "sports",
+    "level": "a2"
+   },
+   "words": 9,
+   "order": 67
+  },
+  {
+   "id": "vocab-sports-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Sports & Fitness (B1, 12 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "sports",
+    "level": "b1"
+   },
+   "words": 12,
+   "order": 68
+  },
+  {
+   "id": "vocab-sports-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Sports & Fitness (B2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "sports",
+    "level": "b2"
+   },
+   "words": 4,
+   "order": 69
+  },
+  {
+   "id": "vocab-arts-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Arts & Culture (A2, 8 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "arts",
+    "level": "a2"
+   },
+   "words": 8,
+   "order": 70
+  },
+  {
+   "id": "vocab-arts-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Arts & Culture (B1, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "arts",
+    "level": "b1"
+   },
+   "words": 11,
+   "order": 71
+  },
+  {
+   "id": "vocab-arts-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Arts & Culture (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "arts",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 72
+  },
+  {
+   "id": "vocab-colors-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Colors, Shapes & Quantities (A2, 16 words)",
+   "minutes": 6,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "colors",
+    "level": "a2"
+   },
+   "words": 16,
+   "order": 73
+  },
+  {
+   "id": "vocab-colors-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Colors, Shapes & Quantities (B1, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "colors",
+    "level": "b1"
+   },
+   "words": 9,
+   "order": 74
+  },
+  {
+   "id": "vocab-actions-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Daily Action Verbs (A2, 11 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "actions",
+    "level": "a2"
+   },
+   "words": 11,
+   "order": 75
+  },
+  {
+   "id": "vocab-actions-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Daily Action Verbs (B1, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "actions",
+    "level": "b1"
+   },
+   "words": 10,
+   "order": 76
+  },
+  {
+   "id": "vocab-actions-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Daily Action Verbs (B2, 4 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "actions",
+    "level": "b2"
+   },
+   "words": 4,
+   "order": 77
+  },
+  {
+   "id": "vocab-connectors-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Connectors & Linking Words (A2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "connectors",
+    "level": "a2"
+   },
+   "words": 7,
+   "order": 78
+  },
+  {
+   "id": "vocab-connectors-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Connectors & Linking Words (B1, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "connectors",
+    "level": "b1"
+   },
+   "words": 10,
+   "order": 79
+  },
+  {
+   "id": "vocab-connectors-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Connectors & Linking Words (B2, 8 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "connectors",
+    "level": "b2"
+   },
+   "words": 8,
+   "order": 80
+  },
+  {
+   "id": "vocab-professions-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Professions & Workplace (A2, 5 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "professions",
+    "level": "a2"
+   },
+   "words": 5,
+   "order": 81
+  },
+  {
+   "id": "vocab-professions-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Professions & Workplace (B1, 13 words)",
+   "minutes": 5,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "professions",
+    "level": "b1"
+   },
+   "words": 13,
+   "order": 82
+  },
+  {
+   "id": "vocab-professions-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Professions & Workplace (B2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "professions",
+    "level": "b2"
+   },
+   "words": 7,
+   "order": 83
+  },
+  {
+   "id": "vocab-time-freq-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Time Expressions & Frequency (A2, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "time_freq",
+    "level": "a2"
+   },
+   "words": 10,
+   "order": 84
+  },
+  {
+   "id": "vocab-time-freq-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Time Expressions & Frequency (B1, 9 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "time_freq",
+    "level": "b1"
+   },
+   "words": 9,
+   "order": 85
+  },
+  {
+   "id": "vocab-time-freq-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Time Expressions & Frequency (B2, 6 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "time_freq",
+    "level": "b2"
+   },
+   "words": 6,
+   "order": 86
+  },
+  {
+   "id": "vocab-adjectives-a2",
+   "section": "vocabulary",
+   "skill": "vocabulary:a2",
+   "level": "a2",
+   "title": "Adjectives & Descriptions (A2, 8 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "adjectives",
+    "level": "a2"
+   },
+   "words": 8,
+   "order": 87
+  },
+  {
+   "id": "vocab-adjectives-b1",
+   "section": "vocabulary",
+   "skill": "vocabulary:b1",
+   "level": "b1",
+   "title": "Adjectives & Descriptions (B1, 10 words)",
+   "minutes": 4,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "adjectives",
+    "level": "b1"
+   },
+   "words": 10,
+   "order": 88
+  },
+  {
+   "id": "vocab-adjectives-b2",
+   "section": "vocabulary",
+   "skill": "vocabulary:b2",
+   "level": "b2",
+   "title": "Adjectives & Descriptions (B2, 7 words)",
+   "minutes": 3,
+   "page": "/pages/vocabulary.html",
+   "locator": {
+    "theme": "adjectives",
+    "level": "b2"
+   },
+   "words": 7,
+   "order": 89
+  },
+  {
+   "id": "reading-001",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "Annonce de location",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-001"
+   },
+   "order": 0
+  },
+  {
+   "id": "reading-002",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "Le Menu du Restaurant",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-002"
+   },
+   "order": 1
+  },
+  {
+   "id": "reading-003",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "La Prévision Météorologique",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-003"
+   },
+   "order": 2
+  },
+  {
+   "id": "reading-004",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Offre d'Emploi - Développeur Web",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-004"
+   },
+   "order": 3
+  },
+  {
+   "id": "reading-005",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Changements Climatiques au Canada",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-005"
+   },
+   "order": 4
+  },
+  {
+   "id": "reading-006",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Découvrir la Beauté de la Vallée de la Matapédia",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-006"
+   },
+   "order": 5
+  },
+  {
+   "id": "reading-007",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Les Bienfaits de l'Activité Physique Quotidienne",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-007"
+   },
+   "order": 6
+  },
+  {
+   "id": "reading-008",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "La Technologie Transforme l'Éducation",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-008"
+   },
+   "order": 7
+  },
+  {
+   "id": "reading-009",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "Rapport: L'Économie Canadienne en 2026",
+   "minutes": 6,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-009"
+   },
+   "order": 8
+  },
+  {
+   "id": "reading-010",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "Les Festivals Francophones: Célébration de la Culture",
+   "minutes": 7,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-010"
+   },
+   "order": 9
+  },
+  {
+   "id": "reading-011",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "Mon nouveau quartier",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-011"
+   },
+   "order": 10
+  },
+  {
+   "id": "reading-012",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "Visite de la ville",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-012"
+   },
+   "order": 11
+  },
+  {
+   "id": "reading-013",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "Ouvrir un compte bancaire",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-013"
+   },
+   "order": 12
+  },
+  {
+   "id": "reading-014",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "S'installer au Canada",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-014"
+   },
+   "order": 13
+  },
+  {
+   "id": "reading-015",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Les parcs nationaux du Canada",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-015"
+   },
+   "order": 14
+  },
+  {
+   "id": "reading-016",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Le hockey au Canada",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-016"
+   },
+   "order": 15
+  },
+  {
+   "id": "reading-017",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Changer de carrière",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-017"
+   },
+   "order": 16
+  },
+  {
+   "id": "reading-018",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Les services numériques au Québec",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-018"
+   },
+   "order": 17
+  },
+  {
+   "id": "reading-019",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "La scène culturelle montréalaise",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-019"
+   },
+   "order": 18
+  },
+  {
+   "id": "reading-020",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "Le système de santé canadien",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-020"
+   },
+   "order": 19
+  },
+  {
+   "id": "reading-021",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "Le bilinguisme au Canada",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-021"
+   },
+   "order": 20
+  },
+  {
+   "id": "reading-022",
+   "section": "reading",
+   "skill": "reading:a2",
+   "level": "a2",
+   "title": "Ma routine quotidienne",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-022"
+   },
+   "order": 21
+  },
+  {
+   "id": "reading-023",
+   "section": "reading",
+   "skill": "reading:b1",
+   "level": "b1",
+   "title": "Le réseau de transport au Québec",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-023"
+   },
+   "order": 22
+  },
+  {
+   "id": "reading-024",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "L'économie numérique au Québec",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-024"
+   },
+   "order": 23
+  },
+  {
+   "id": "reading-025",
+   "section": "reading",
+   "skill": "reading:b2",
+   "level": "b2",
+   "title": "La gastronomie québécoise",
+   "minutes": 5,
+   "page": "/pages/reading.html",
+   "locator": {
+    "id": "reading-025"
+   },
+   "order": 24
+  },
+  {
+   "id": "listen-001",
+   "section": "listening",
+   "skill": "listening:a2",
+   "level": "a2",
+   "title": "Airport Announcement - Flight Delay",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-001"
+   },
+   "order": 0
+  },
+  {
+   "id": "listen-002",
+   "section": "listening",
+   "skill": "listening:a2",
+   "level": "a2",
+   "title": "Phone Message - Doctor Appointment",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-002"
+   },
+   "order": 1
+  },
+  {
+   "id": "listen-003",
+   "section": "listening",
+   "skill": "listening:a2",
+   "level": "a2",
+   "title": "Store Announcement - Closing Time Sale",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-003"
+   },
+   "order": 2
+  },
+  {
+   "id": "listen-004",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Radio News - Weather and Events",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-004"
+   },
+   "order": 3
+  },
+  {
+   "id": "listen-005",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Voicemail from Friend - Party Invitation",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-005"
+   },
+   "order": 4
+  },
+  {
+   "id": "listen-006",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Customer Service Call - Internet Problem",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-006"
+   },
+   "order": 5
+  },
+  {
+   "id": "listen-007",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Train Station Announcement - Schedule Change",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-007"
+   },
+   "order": 6
+  },
+  {
+   "id": "listen-008",
+   "section": "listening",
+   "skill": "listening:b2",
+   "level": "b2",
+   "title": "Radio Interview - Author Discussing Book",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-008"
+   },
+   "order": 7
+  },
+  {
+   "id": "listen-009",
+   "section": "listening",
+   "skill": "listening:b2",
+   "level": "b2",
+   "title": "University Lecture Excerpt - History",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-009"
+   },
+   "order": 8
+  },
+  {
+   "id": "listen-010",
+   "section": "listening",
+   "skill": "listening:b2",
+   "level": "b2",
+   "title": "Business Meeting Discussion - Project Update",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-010"
+   },
+   "order": 9
+  },
+  {
+   "id": "listen-011",
+   "section": "listening",
+   "skill": "listening:a2",
+   "level": "a2",
+   "title": "Annonce météo",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-011"
+   },
+   "order": 10
+  },
+  {
+   "id": "listen-012",
+   "section": "listening",
+   "skill": "listening:a2",
+   "level": "a2",
+   "title": "Message sur le répondeur",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-012"
+   },
+   "order": 11
+  },
+  {
+   "id": "listen-013",
+   "section": "listening",
+   "skill": "listening:a2",
+   "level": "a2",
+   "title": "Annonce dans le métro",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-013"
+   },
+   "order": 12
+  },
+  {
+   "id": "listen-014",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Entrevue radio sur l'immigration",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-014"
+   },
+   "order": 13
+  },
+  {
+   "id": "listen-015",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Conversation entre collègues",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-015"
+   },
+   "order": 14
+  },
+  {
+   "id": "listen-016",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Annonce d'un festival",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-016"
+   },
+   "order": 15
+  },
+  {
+   "id": "listen-017",
+   "section": "listening",
+   "skill": "listening:b2",
+   "level": "b2",
+   "title": "Reportage sur le logement",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-017"
+   },
+   "order": 16
+  },
+  {
+   "id": "listen-018",
+   "section": "listening",
+   "skill": "listening:b2",
+   "level": "b2",
+   "title": "Débat sur l'environnement",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-018"
+   },
+   "order": 17
+  },
+  {
+   "id": "listen-019",
+   "section": "listening",
+   "skill": "listening:b1",
+   "level": "b1",
+   "title": "Visite guidée d'un musée",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-019"
+   },
+   "order": 18
+  },
+  {
+   "id": "listen-020",
+   "section": "listening",
+   "skill": "listening:b2",
+   "level": "b2",
+   "title": "Analyse économique à la radio",
+   "minutes": 4,
+   "page": "/pages/listening.html",
+   "locator": {
+    "id": "listen-020"
+   },
+   "order": 19
+  },
+  {
+   "id": "conv-01",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Au magasin - Acheter un t-shirt",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 1
+   },
+   "order": 0
+  },
+  {
+   "id": "conv-02",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Au magasin - Retourner/Échanger des vêtements",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 2
+   },
+   "order": 1
+  },
+  {
+   "id": "conv-03",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Au café - Commander un café et une pâtisserie",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 3
+   },
+   "order": 2
+  },
+  {
+   "id": "conv-04",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "À la boulangerie - Acheter du pain",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 4
+   },
+   "order": 3
+  },
+  {
+   "id": "conv-05",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "Chez le médecin - Prendre rendez-vous",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 5
+   },
+   "order": 4
+  },
+  {
+   "id": "conv-06",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "À la banque - Ouvrir un compte",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 6
+   },
+   "order": 5
+  },
+  {
+   "id": "conv-07",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "Au travail - Rencontrer un nouveau collègue",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 7
+   },
+   "order": 6
+  },
+  {
+   "id": "conv-08",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "Au restaurant - Gérer une commande incorrecte",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 8
+   },
+   "order": 7
+  },
+  {
+   "id": "conv-09",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "À la pharmacie - Demander un médicament",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 9
+   },
+   "order": 8
+  },
+  {
+   "id": "conv-10",
+   "section": "speaking",
+   "skill": "speaking:b2",
+   "level": "b2",
+   "title": "Entretien d'embauche - Entrevue d'emploi",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 10
+   },
+   "order": 9
+  },
+  {
+   "id": "conv-11",
+   "section": "speaking",
+   "skill": "speaking:b2",
+   "level": "b2",
+   "title": "À l'agence immobilière - Louer un appartement",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 11
+   },
+   "order": 10
+  },
+  {
+   "id": "conv-12",
+   "section": "speaking",
+   "skill": "speaking:b2",
+   "level": "b2",
+   "title": "Discussion d'affaires - Négocier un contrat",
+   "minutes": 7,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 12
+   },
+   "order": 11
+  },
+  {
+   "id": "conv-13",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "À la banque",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 13
+   },
+   "order": 12
+  },
+  {
+   "id": "conv-14",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "Chez le médecin",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 14
+   },
+   "order": 13
+  },
+  {
+   "id": "conv-15",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Demander son chemin",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 15
+   },
+   "order": 14
+  },
+  {
+   "id": "conv-16",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "L'entrevue d'emploi",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 16
+   },
+   "order": 15
+  },
+  {
+   "id": "conv-17",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "Louer un appartement",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 17
+   },
+   "order": 16
+  },
+  {
+   "id": "conv-18",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Au bureau de poste",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 18
+   },
+   "order": 17
+  },
+  {
+   "id": "conv-19",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Inscription aux cours de français",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 19
+   },
+   "order": 18
+  },
+  {
+   "id": "conv-20",
+   "section": "speaking",
+   "skill": "speaking:b1",
+   "level": "b1",
+   "title": "Discussion sur les loisirs",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 20
+   },
+   "order": 19
+  },
+  {
+   "id": "conv-21",
+   "section": "speaking",
+   "skill": "speaking:b2",
+   "level": "b2",
+   "title": "Réclamation au service client",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 21
+   },
+   "order": 20
+  },
+  {
+   "id": "conv-22",
+   "section": "speaking",
+   "skill": "speaking:b2",
+   "level": "b2",
+   "title": "La réunion de copropriété",
+   "minutes": 5,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 22
+   },
+   "order": 21
+  },
+  {
+   "id": "conv-23",
+   "section": "speaking",
+   "skill": "speaking:a2",
+   "level": "a2",
+   "title": "Au centre sportif",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 23
+   },
+   "order": 22
+  },
+  {
+   "id": "conv-24",
+   "section": "speaking",
+   "skill": "speaking:b2",
+   "level": "b2",
+   "title": "Entretien sur l'immigration",
+   "minutes": 6,
+   "page": "/pages/conversations.html",
+   "locator": {
+    "id": 24
+   },
+   "order": 23
+  },
+  {
+   "id": "trick-01",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The 30-Second Pre-Exam Brain Dump",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 1
+   },
+   "order": 1
+  },
+  {
+   "id": "trick-02",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "Answer All Questions — Even Guesses",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 2
+   },
+   "order": 2
+  },
+  {
+   "id": "trick-03",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The First Instinct Wins 70% of the Time",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 3
+   },
+   "order": 3
+  },
+  {
+   "id": "trick-04",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "Time Boxing — Ruthless Allocation",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 4
+   },
+   "order": 4
+  },
+  {
+   "id": "trick-05",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The Elimination Power Move",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 5
+   },
+   "order": 5
+  },
+  {
+   "id": "trick-06",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "Skimming vs. Reading — Know When to Do Which",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 6
+   },
+   "order": 6
+  },
+  {
+   "id": "trick-07",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The Keyword Spotting Technique",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 7
+   },
+   "order": 7
+  },
+  {
+   "id": "trick-08",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The 15-Second Pause Trick in Speaking",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 8
+   },
+   "order": 8
+  },
+  {
+   "id": "trick-09",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The Echo Technique in Listening",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 9
+   },
+   "order": 9
+  },
+  {
+   "id": "trick-10",
+   "section": "technique",
+   "skill": "technique:quick",
+   "level": "a2",
+   "title": "The Abbreviation Strategy in Writing",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 10
+   },
+   "order": 10
+  },
+  {
+   "id": "trick-11",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "-tion words are ALWAYS feminine",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 11
+   },
+   "order": 11
+  },
+  {
+   "id": "trick-12",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "DR MRS VANDERTRAMP = Être Verbs",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 12
+   },
+   "order": 12
+  },
+  {
+   "id": "trick-13",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Words Ending in -eux are Usually Masculine",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 13
+   },
+   "order": 13
+  },
+  {
+   "id": "trick-14",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Silent Letters at the End (90% of the Time)",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 14
+   },
+   "order": 14
+  },
+  {
+   "id": "trick-15",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "The Subjunctive Trigger Words",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 15
+   },
+   "order": 15
+  },
+  {
+   "id": "trick-16",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Adjective Placement = Meaning",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 16
+   },
+   "order": 16
+  },
+  {
+   "id": "trick-17",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Verb Tense \"Logic\" for Context Clues",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 17
+   },
+   "order": 17
+  },
+  {
+   "id": "trick-18",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Infinitif vs. Conjugated = Grammar Marker",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 18
+   },
+   "order": 18
+  },
+  {
+   "id": "trick-19",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Negation Sandwich = Ne ... pas",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 19
+   },
+   "order": 19
+  },
+  {
+   "id": "trick-20",
+   "section": "technique",
+   "skill": "technique:grammar",
+   "level": "a2",
+   "title": "Past Participle Agreement Rule",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 20
+   },
+   "order": 20
+  },
+  {
+   "id": "trick-21",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "English -tion → French -tion (Instant 500+ Words)",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 21
+   },
+   "order": 21
+  },
+  {
+   "id": "trick-22",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "English -ity → French -ité (300+ More Words)",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 22
+   },
+   "order": 22
+  },
+  {
+   "id": "trick-23",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "English -ous → French -eux (Adjective Bonanza)",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 23
+   },
+   "order": 23
+  },
+  {
+   "id": "trick-24",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "The False Friends Trap — Watch Out!",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 24
+   },
+   "order": 24
+  },
+  {
+   "id": "trick-25",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "Mnemonic Sentences for Core Vocabulary",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 25
+   },
+   "order": 25
+  },
+  {
+   "id": "trick-26",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "Context Clues > Dictionary",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 26
+   },
+   "order": 26
+  },
+  {
+   "id": "trick-27",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "Word Family Patterns",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 27
+   },
+   "order": 27
+  },
+  {
+   "id": "trick-28",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "The \"Frequency Illusion\" — Master High-Frequency Words",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 28
+   },
+   "order": 28
+  },
+  {
+   "id": "trick-29",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "The Sentence Method — Words Stick Better in Context",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 29
+   },
+   "order": 29
+  },
+  {
+   "id": "trick-30",
+   "section": "technique",
+   "skill": "technique:vocab",
+   "level": "a2",
+   "title": "The 3-Day Review Rule",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 30
+   },
+   "order": 30
+  },
+  {
+   "id": "trick-31",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Read Questions BEFORE the Passage",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 31
+   },
+   "order": 31
+  },
+  {
+   "id": "trick-32",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Mark Keywords in Questions",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 32
+   },
+   "order": 32
+  },
+  {
+   "id": "trick-33",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "The \"Answer is in the Text\" Rule",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 33
+   },
+   "order": 33
+  },
+  {
+   "id": "trick-34",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Synonym Recognition",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 34
+   },
+   "order": 34
+  },
+  {
+   "id": "trick-35",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Negation Flips Meaning — Watch for \"ne... pas\"",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 35
+   },
+   "order": 35
+  },
+  {
+   "id": "trick-36",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Pronoun Reference — Track \"it/he/she\"",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 36
+   },
+   "order": 36
+  },
+  {
+   "id": "trick-37",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Extreme Answers Are Usually Wrong",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 37
+   },
+   "order": 37
+  },
+  {
+   "id": "trick-38",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Topic Sentences = Main Ideas",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 38
+   },
+   "order": 38
+  },
+  {
+   "id": "trick-39",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Signal Words Predict Answers",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 39
+   },
+   "order": 39
+  },
+  {
+   "id": "trick-40",
+   "section": "technique",
+   "skill": "technique:reading",
+   "level": "a2",
+   "title": "Time Management — 2 Minutes per Question MAX",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 40
+   },
+   "order": 40
+  },
+  {
+   "id": "trick-41",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Pre-Read All Questions BEFORE Audio Plays",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 41
+   },
+   "order": 41
+  },
+  {
+   "id": "trick-42",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Note-Taking = KEY WORDS ONLY",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 42
+   },
+   "order": 42
+  },
+  {
+   "id": "trick-43",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Tone of Voice Reveals Meaning",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 43
+   },
+   "order": 43
+  },
+  {
+   "id": "trick-44",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Numbers, Names, Dates — Write Them Down IMMEDIATELY",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 44
+   },
+   "order": 44
+  },
+  {
+   "id": "trick-45",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Listen for Signal Words",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 45
+   },
+   "order": 45
+  },
+  {
+   "id": "trick-46",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Repeated Information = Important",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 46
+   },
+   "order": 46
+  },
+  {
+   "id": "trick-47",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Intonation Changes Meaning",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 47
+   },
+   "order": 47
+  },
+  {
+   "id": "trick-48",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Pauses Indicate Thought/Emotion",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 48
+   },
+   "order": 48
+  },
+  {
+   "id": "trick-49",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "First Mention Often Wrong in Multiple-Choice",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 49
+   },
+   "order": 49
+  },
+  {
+   "id": "trick-50",
+   "section": "technique",
+   "skill": "technique:listening",
+   "level": "a2",
+   "title": "Speed Practice — Become Comfortable with Fast French",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 50
+   },
+   "order": 50
+  },
+  {
+   "id": "trick-51",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "The 3-Part Formula Works Every Time",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 51
+   },
+   "order": 51
+  },
+  {
+   "id": "trick-52",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Filler Phrases Buy Thinking Time",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 52
+   },
+   "order": 52
+  },
+  {
+   "id": "trick-53",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Pronunciation > Perfection",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 53
+   },
+   "order": 53
+  },
+  {
+   "id": "trick-54",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "One-Word Answers = Instant Failure",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 54
+   },
+   "order": 54
+  },
+  {
+   "id": "trick-55",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Formal Register = Higher Score",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 55
+   },
+   "order": 55
+  },
+  {
+   "id": "trick-56",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Confidence Matters — Even When Wrong",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 56
+   },
+   "order": 56
+  },
+  {
+   "id": "trick-57",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Use Examples to Show Depth",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 57
+   },
+   "order": 57
+  },
+  {
+   "id": "trick-58",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Correct Mistakes Immediately",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 58
+   },
+   "order": 58
+  },
+  {
+   "id": "trick-59",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Eye Contact & Body Language Matter",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 59
+   },
+   "order": 59
+  },
+  {
+   "id": "trick-60",
+   "section": "technique",
+   "skill": "technique:speaking",
+   "level": "a2",
+   "title": "Practice WITH a Timer",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 60
+   },
+   "order": 60
+  },
+  {
+   "id": "trick-61",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "The 5-Paragraph Essay Template",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 61
+   },
+   "order": 61
+  },
+  {
+   "id": "trick-62",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Connectors = Instant Organization",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 62
+   },
+   "order": 62
+  },
+  {
+   "id": "trick-63",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Show, Don't Tell — Use Examples",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 63
+   },
+   "order": 63
+  },
+  {
+   "id": "trick-64",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Vary Sentence Structure",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 64
+   },
+   "order": 64
+  },
+  {
+   "id": "trick-65",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Avoid Repeating the Same Words",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 65
+   },
+   "order": 65
+  },
+  {
+   "id": "trick-66",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Avoid Common Spelling Mistakes",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 66
+   },
+   "order": 66
+  },
+  {
+   "id": "trick-67",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Use the Conditional for Politeness",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 67
+   },
+   "order": 67
+  },
+  {
+   "id": "trick-68",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Paragraph Structure = Organization",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 68
+   },
+   "order": 68
+  },
+  {
+   "id": "trick-69",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Incorporate a Counterargument",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 69
+   },
+   "order": 69
+  },
+  {
+   "id": "trick-70",
+   "section": "technique",
+   "skill": "technique:writing",
+   "level": "a2",
+   "title": "Proofread Your Essay — Save 10 Minutes",
+   "minutes": 2,
+   "page": "/pages/tricks.html",
+   "locator": {
+    "number": 70
+   },
+   "order": 70
+  }
+ ]
+}

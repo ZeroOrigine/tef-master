@@ -28,7 +28,8 @@ const TEFProgress = {
       conversations: { practiced: [] },
       studyTime: { total: 0, sessions: [] },
       xp: 0,
-      badges: []
+      badges: [],
+      tutor: null   // My Plan: { v, profile, state, updatedAt }. Written by js/tutor/plan-ui.js.
     };
   },
 
@@ -211,7 +212,30 @@ const TEFProgress = {
       return true;
     });
 
+    // My Plan: the goal comes from whichever side was saved last. Finished lessons from both sides are kept.
+    merged.tutor = this._mergeTutor(local.tutor, cloud.tutor);
+
     return merged;
+  },
+
+  _mergeTutor: function(a, b) {
+    var ok = function(t) { return !!(t && typeof t === 'object' && t.profile && typeof t.profile === 'object'); };
+    if (!ok(a) && !ok(b)) return null;
+    if (!ok(a)) return b;
+    if (!ok(b)) return a;
+    var newer = String(a.updatedAt || '') >= String(b.updatedAt || '') ? a : b;
+    var older = newer === a ? b : a;
+    var out = JSON.parse(JSON.stringify(newer));
+    out.state = (out.state && typeof out.state === 'object') ? out.state : {};
+    var done = (out.state.completed && typeof out.state.completed === 'object') ? out.state.completed : {};
+    var other = (older.state && older.state.completed && typeof older.state.completed === 'object') ? older.state.completed : {};
+    for (var id in other) {
+      if (other.hasOwnProperty(id) && typeof other[id] === 'string' && (!done[id] || other[id] < done[id])) done[id] = other[id];
+    }
+    out.state.completed = done;
+    // A lesson finished on the other device is no longer "skipped".
+    if (Array.isArray(out.state.skipped)) out.state.skipped = out.state.skipped.filter(function(x) { return !done[x]; });
+    return out;
   },
 
   _union: function(arr1, arr2) {

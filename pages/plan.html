@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Study Plan - TEF Master</title>
+  <meta name="description" content="A day-by-day TEF Canada study plan built from your exam date, your level and the minutes you have. Free to try.">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* Every class on this page starts with pl- so nothing here can change another page. */
+    .pl-hero { padding: 2rem 1rem; }
+    .pl-hero h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); }
+    .pl-card { padding: 1.25rem; }
+    .pl-h2 { font-size: 1.15rem; color: var(--primary); margin: 0 0 .5rem; line-height: 1.3; }
+    .pl-muted { color: var(--text-light); font-size: .92rem; }
+    .pl-hint { color: var(--text-light); font-size: .85rem; margin-top: .35rem; }
+    .pl-foot { color: var(--text-light); font-size: .82rem; text-align: center; margin: 1rem 0 2rem; }
+    .pl-label { display: block; font-weight: 700; margin: 1.1rem 0 .35rem; color: var(--text); }
+    .pl-input { width: 100%; max-width: 100%; padding: .7rem .8rem; font-size: 1rem; border: 2px solid var(--border); border-radius: 10px; background: #fff; color: var(--text); font-family: inherit; min-height: 44px; }
+    .pl-input:focus { outline: none; border-color: var(--primary-light); }
+    .pl-input:disabled { background: #f1f5f9; color: #94a3b8; }
+    .pl-input-small { width: 110px; flex: 0 0 110px; }
+    .pl-check { display: flex; align-items: center; gap: .5rem; margin-top: .5rem; font-size: .95rem; cursor: pointer; }
+    .pl-check input, .pl-tick { width: 22px; height: 22px; flex: 0 0 22px; accent-color: var(--success); cursor: pointer; }
+    .pl-row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+    .pl-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: 1.1rem; }
+    .pl-error { color: #b91c1c; font-weight: 600; margin-top: .75rem; min-height: 1.2rem; font-size: .92rem; }
+    .pl-link { background: none; border: none; color: var(--primary-light); font-weight: 600; cursor: pointer; text-decoration: underline; font-size: inherit; font-family: inherit; padding: .25rem; }
+    .pl-btn-small { padding: .55rem 1.1rem; font-size: .9rem; min-height: 44px; }
+
+    .pl-status { border-left: 5px solid var(--success); }
+    .pl-status.pl-warn, .pl-card.pl-warn { border-left: 5px solid var(--warning); background: #fffbeb; }
+    .pl-goal { font-size: .88rem; color: var(--text-light); margin-bottom: .5rem; }
+    .pl-status-line { margin: .15rem 0; font-weight: 600; }
+    .pl-status .btn { margin-top: .6rem; }
+
+    .pl-day-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; margin-bottom: .4rem; }
+    .pl-day-head .pl-h2 { margin: 0; }
+    .pl-pill { background: var(--primary-bg); color: var(--primary); font-weight: 700; font-size: .82rem; padding: .2rem .7rem; border-radius: 999px; white-space: nowrap; }
+    .pl-allgood { color: #047857; font-weight: 700; margin: .4rem 0; }
+    .pl-block { margin-top: .8rem; }
+    .pl-block-head { display: flex; justify-content: space-between; font-weight: 700; font-size: .92rem; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: .2rem; }
+    .pl-block-done .pl-block-head { color: #047857; }
+    .pl-items { list-style: none; margin: 0; padding: 0; }
+    .pl-item { display: flex; align-items: center; gap: .6rem; padding: .5rem 0; border-bottom: 1px dashed var(--border); min-height: 44px; }
+    .pl-item:last-child { border-bottom: none; }
+    .pl-item-title { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; font-size: .95rem; line-height: 1.35; }
+    .pl-item-min { color: var(--text-light); font-size: .82rem; white-space: nowrap; font-weight: 600; }
+    .pl-done .pl-item-title { text-decoration: line-through; color: var(--text-light); }
+    .pl-tick-space { width: 22px; flex: 0 0 22px; text-align: center; color: var(--text-light); }
+    .pl-open { flex: 0 0 auto; color: var(--primary-light); font-weight: 700; font-size: .88rem; text-decoration: none; padding: .45rem .7rem; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+    .pl-open:hover { background: var(--primary-bg); }
+    .pl-skip { flex: 0 0 auto; background: none; border: none; color: #64748b; font-size: .78rem; cursor: pointer; text-decoration: underline; padding: .45rem .2rem; font-family: inherit; }
+
+    .pl-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .pl-chip { border: 2px solid var(--primary-light); background: #fff; color: var(--primary); font-weight: 600; font-size: .88rem; padding: .5rem .9rem; border-radius: 999px; cursor: pointer; min-height: 44px; font-family: inherit; }
+    .pl-chip:hover:not(:disabled) { background: var(--primary-bg); }
+    .pl-chip:disabled { opacity: .45; cursor: not-allowed; }
+    .pl-chip-on { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .pl-chip-on:hover:not(:disabled) { background: var(--primary); }
+    .pl-chip-undo { border-color: var(--border); color: var(--text-light); }
+    .pl-note { margin-top: .8rem; padding: .6rem .8rem; background: #ecfdf5; border-radius: 8px; color: #065f46; font-size: .9rem; font-weight: 600; }
+
+    .pl-chat-list { max-height: 340px; overflow-y: auto; display: flex; flex-direction: column; gap: .5rem; padding: .25rem 0 .75rem; }
+    .pl-msg { max-width: 88%; padding: .55rem .8rem; border-radius: 12px; font-size: .94rem; line-height: 1.45; overflow-wrap: anywhere; white-space: pre-wrap; }
+    .pl-msg-user { align-self: flex-end; background: var(--primary-light); color: #fff; border-bottom-right-radius: 4px; }
+    .pl-msg-assistant { align-self: flex-start; background: #f1f5f9; color: var(--text); border-bottom-left-radius: 4px; }
+    .pl-msg-err { background: #fef2f2; color: #991b1b; }
+    .pl-msg-wait { color: var(--text-light); font-style: italic; }
+    .pl-msg-note { margin-top: .4rem; padding-top: .4rem; border-top: 1px solid #cbd5e1; font-size: .84rem; font-weight: 700; color: #065f46; }
+    .pl-chat-form { display: flex; gap: .5rem; }
+    .pl-chat-form .pl-input { flex: 1 1 auto; min-width: 0; }
+
+    .pl-day { border-top: 1px solid var(--border); padding: .6rem 0; }
+    .pl-day:first-of-type { border-top: none; }
+    .pl-day-sum { display: flex; justify-content: space-between; gap: .5rem; cursor: pointer; font-weight: 700; color: var(--text); min-height: 32px; align-items: center; }
+    .pl-day-name { color: var(--primary); }
+    .pl-locked { border: 2px dashed #cbd5e1; background: #f8fafc; }
+    .pl-locked-inline { border-radius: 12px; padding: 1rem; margin-top: .8rem; }
+    .pl-flash { animation: pl-flash 2.4s ease-out 1; }
+    @keyframes pl-flash { 0% { background: #d1fae5; } 100% { background: transparent; } }
+    @media (prefers-reduced-motion: reduce) { .pl-flash { animation: none; outline: 2px solid var(--success); } }
+    @media (max-width: 520px) {
+      .pl-card { padding: 1rem .85rem; }
+      .pl-item { flex-wrap: wrap; }
+      .pl-item-title { flex-basis: calc(100% - 40px); }
+      .pl-item-min { margin-left: 34px; }
+      .pl-msg { max-width: 96%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero pl-hero">
+    <h1>My Study Plan</h1>
+    <p>A day-by-day plan for your exam date, your level and the time you have. Change it any time.</p>
+  </div>
+
+  <div class="container-narrow">
+    <div id="planApp"><noscript>This page needs JavaScript to build your plan.</noscript></div>
+  </div>
+
+  <script src="../js/nav.js?v=3"></script>
+  <script src="../js/progress-tracker.js?v=3"></script>
+  <script src="../js/tutor/planner.js?v=1"></script>
+  <script>
+    renderNav('plan');
+    renderFooter();
+  </script>
+  <script src="../js/tutor/plan-ui.js?v=1"></script>
+</body>
+</html>
