@@ -12,7 +12,7 @@ const has = (cmds, type, test) => cmds.some((c) => c.type === type && (!test || 
 const none = (r) => r.commands.length === 0;
 const CASES = [
   ['slower please, this is too much for me', (r) => has(r.commands, 'set_pace', (c) => c.value === 'slower')],
-  ['I can only do 15 minutes a day', (r) => has(r.commands, 'set_minutes', (c) => c.value === 15) && !/still fit|fits before|will fit/i.test(r.reply)],
+  ['I can only do 15 minutes a day', (r) => has(r.commands, 'set_minutes', (c) => c.value === 15) && !/still (fit|cover)|fits before|will fit|cover all|finish (on time|before)/i.test(r.reply)],
   ['I only have 10 minutes today', (r) => has(r.commands, 'today_minutes', (c) => c.value === 10)],
   ['No study today, I am sick', (r) => has(r.commands, 'today_minutes', (c) => c.value === 0)],
   ['more listening practice please', (r) => has(r.commands, 'focus', (c) => c.section === 'listening' && c.value === 'more')],

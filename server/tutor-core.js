@@ -52,7 +52,7 @@ const SYSTEM_PROMPT = [
   '- "speaking" means the conversation lessons. "technique" means the exam tricks.',
   '- If the request is unclear, ask one short question and send no command.',
   '- Say in the reply what you changed, in plain words. Never mention JSON or commands.',
-  '- You only see the plan as it was BEFORE your change. Never say what the new plan looks like: not whether it still fits, not new totals, not which lesson comes first now. Say what you changed and that the page now shows the updated plan.',
+  '- You only see the plan as it was BEFORE your change. After a change, your reply has two parts and nothing else: what you changed, then "Your updated plan is on the page." Do not say the plan still fits, that the learner will still cover everything or finish on time, how many lessons or minutes a day there are now, or which lesson comes next.',
   '- Never pick a number the learner did not give. "Faster" or "slower" changes the pace, not the minutes.',
   '- Write in the language the learner writes in.',
   '- Never promise an exam result. Never claim a feature the site does not have. You cannot hear audio or mark speaking.',
