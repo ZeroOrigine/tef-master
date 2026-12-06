@@ -99,10 +99,12 @@
   /* ---------- changing the plan ---------- */
   function plan() { return P.buildPlan(INDEX, S.profile, S.state, todayLocal()); }
   function nextStudyDay(pl, today) { for (var i = 0; i < pl.days.length; i++) if (pl.days[i].date > today && pl.days[i].items.length) return pl.days[i]; return null; }
-  function daySummary(d) { return d ? plural(d.items.length, 'item') + ', ' + mins(d.minutes) : 'nothing planned'; }
+  function daySummary(d) { return d ? plural(d.items.length, 'activity').replace('activitys', 'activities') + ', ' + mins(d.minutes) : 'nothing planned'; }
+  function paceWord(p) { return p === 'regular' ? 'normal' : p; }
+  function signIn() { if (typeof showAccessGate === 'function') showAccessGate(); else window.location.href = '/index.html#access'; }
   function words(cmd) {
     var t = cmd.type, v = cmd.value, u = byId[cmd.unitId];
-    if (t === 'set_pace') return 'Pace: ' + v;
+    if (t === 'set_pace') return 'Pace: ' + paceWord(v);
     if (t === 'set_minutes') return v + ' minutes a day';
     if (t === 'today_minutes') return v === 0 ? 'No study today' : 'Today only: ' + v + ' minutes';
     if (t === 'focus') return (v === 'normal' ? 'Normal amount of ' : v === 'more' ? 'More ' : 'Less ') + SEC[cmd.section][1].toLowerCase();
@@ -263,7 +265,7 @@
       }
     }
     if (w.indexOf('saved_progress_had_bad_entries') >= 0) lines.push('Some saved progress could not be read and was left out.');
-    var goal = [p.examDate ? 'Exam ' + niceDate(p.examDate, true) : 'No exam date', 'Target CLB ' + p.targetClb, 'Level ' + p.level.toUpperCase(), p.minutesPerDay + ' min a day', 'Pace ' + p.pace];
+    var goal = [p.examDate ? 'Exam ' + niceDate(p.examDate, true) : 'No exam date', 'Target CLB ' + p.targetClb, 'Level ' + p.level.toUpperCase(), p.minutesPerDay + ' min a day', 'Pace ' + paceWord(p.pace)];
     if (p.restDays.length) goal.push('Rest: ' + p.restDays.map(function (d) { return WD[d].slice(0, 3); }).join(' '));
     Object.keys(p.focus || {}).forEach(function (s) { goal.push((p.focus[s] === 'more' ? 'More ' : 'Less ') + SEC[s][1].toLowerCase()); });
     return h('div', { class: 'card pl-card pl-status pl-' + tone, id: 'pl-status' },
@@ -273,7 +275,7 @@
   }
 
   function itemRow(i, canTick, done) {
-    var open = h('a', { class: 'pl-open', href: i.page + '?plan=' + encodeURIComponent(i.unitId), onclick: function () { try { sessionStorage.setItem('tef_plan_open', JSON.stringify({ id: i.unitId, title: i.title })); } catch (e) { /* not essential */ } } }, isPaid() ? 'Open' : '🔒');
+    var open = h('a', { class: 'pl-open', href: i.page + '?plan=' + encodeURIComponent(i.unitId), onclick: function () { try { sessionStorage.setItem('tef_plan_open', JSON.stringify({ id: i.unitId, title: i.title })); } catch (e) { /* not essential */ } } }, isPaid() ? 'Open' : '🔒 Locked');
     if (!isPaid()) open.setAttribute('title', 'Lessons open with Self-Study');
     var box = (canTick && i.kind !== 'review') ? h('input', { type: 'checkbox', class: 'pl-tick', checked: !!done, 'aria-label': (done ? 'Mark as not done: ' : 'Mark as done: ') + i.title, 'data-unit': i.unitId, onchange: function (e) { tick(i.unitId, e.target.checked); } }) : h('span', { class: 'pl-tick-space' }, i.kind === 'review' ? '↻' : '');
     return h('li', { class: 'pl-item' + (done ? ' pl-done' : ''), 'data-unit': i.unitId, 'data-kind': i.kind }, box,
@@ -282,7 +284,7 @@
   }
   function blocks(d, canTick) {
     var out = P.groupDay(d).map(function (b) {
-      var label = b.kind === 'review' ? ['↻', 'Review'] : SEC[b.section];
+      var label = b.kind === 'review' ? ['↻', 'Review (a quick second look at lessons you finished)'] : SEC[b.section];
       return h('div', { class: 'pl-block' }, h('div', { class: 'pl-block-head' }, h('span', null, label[0] + ' ' + label[1]), h('span', { class: 'pl-item-min' }, mins(b.minutes))),
         h('ul', { class: 'pl-items' }, b.items.map(function (i) { return itemRow(i, canTick, false); })));
     });
@@ -296,7 +298,8 @@
       d ? h('span', { class: 'pl-pill', id: 'pl-today-total' }, (d.doneMinutes ? mins(d.doneMinutes) + ' done · ' : '') + (d.items.length ? mins(d.minutes) + ' to do' : 'all done')) : null);
     if (!d) body = h('p', { class: 'pl-muted', id: 'pl-today-empty' }, 'No study planned today.' + (next ? ' Next study day: ' + dayName(next.date, today) + ' (' + daySummary(next) + ').' : ''));
     else body = [d.items.length ? null : h('p', { class: 'pl-allgood', id: 'pl-today-finished' }, 'Today is done. ' + (next ? 'Next: ' + dayName(next.date, today) + ', ' + daySummary(next) + '.' : '')), blocks(d, isPaid())];
-    return h('div', { class: 'card pl-card pl-today' + (ui.flash[today] ? ' pl-flash' : ''), id: 'pl-today' }, head, body);
+    var help = !d || !d.items.length ? null : h('p', { class: 'pl-hint', id: 'pl-today-help' }, isPaid() ? 'Tap Open to study a lesson. Tick the box when you finish it.' : 'This is your plan for today. The lessons open when you get Self-Study ($39 once).');
+    return h('div', { class: 'card pl-card pl-today' + (ui.flash[today] ? ' pl-flash' : ''), id: 'pl-today' }, head, help, body);
   }
 
   function chips() {
@@ -307,6 +310,7 @@
     var ov = S.state.dayOverrides[today];
     return h('div', { class: 'card pl-card', id: 'pl-chips' },
       h('h2', { class: 'pl-h2' }, 'Change the plan in one tap'),
+      h('p', { class: 'pl-hint pl-hint-top' }, 'Slower = fewer new lessons a day and more review. Faster = more new lessons a day. You can undo any change.'),
       h('div', { class: 'pl-chips' },
         chip('pl-chip-slower', 'Slower', [{ type: 'set_pace', value: order[Math.max(0, pi - 1)] }], pi === 0),
         chip('pl-chip-faster', 'Faster', [{ type: 'set_pace', value: order[Math.min(2, pi + 1)] }], pi === 2),
@@ -324,14 +328,14 @@
         h('h2', { class: 'pl-h2' }, '💬 Ask your coach'),
         h('p', null, 'Type "slower", "I only have 15 minutes on weekdays" or "why is it du pain and not de pain?" and the coach answers and changes your plan.'),
         h('p', { class: 'pl-muted' }, 'Coach chat comes with Self-Study: every lesson for life, and the coach for 90 days, up to 20 messages a day.'),
-        h('div', { class: 'pl-actions' }, h('a', { class: 'btn btn-success', href: BUY, id: 'pl-buy-chat' }, 'Get Self-Study · $39 once'), h('a', { class: 'pl-link', href: '/index.html#access' }, 'I already bought it')));
+        h('div', { class: 'pl-actions' }, h('a', { class: 'btn btn-success', href: BUY, id: 'pl-buy-chat' }, 'Get Self-Study · $39 once'), h('button', { type: 'button', class: 'pl-link pl-signin', onclick: signIn }, 'I already bought it. Sign in')));
     }
     var left = ui.usage ? Math.max(0, ui.usage.cap - ui.usage.used) : null, locked = ui.chatLocked, out = left === 0;
     var list = h('div', { class: 'pl-chat-list', id: 'pl-chat-list', 'aria-live': 'polite' },
       ui.chat.length ? null : h('p', { class: 'pl-muted' }, 'Ask about French or the exam, or tell the coach what to change. For example: "slower", "no study on Fridays", "more listening", "my exam moved to 20 March".'),
       ui.chat.map(function (m) { return h('div', { class: 'pl-msg pl-msg-' + m.role + (m.err ? ' pl-msg-err' : '') }, h('div', { class: 'pl-msg-text' }, m.text), m.note ? h('div', { class: 'pl-msg-note' }, 'Plan updated: ' + m.note) : null); }),
       ui.sending ? h('div', { class: 'pl-msg pl-msg-assistant pl-msg-wait', id: 'pl-chat-wait' }, 'The coach is thinking…') : null);
-    var input = h('input', { type: 'text', id: 'pl-chat-input', class: 'pl-input', maxlength: '500', autocomplete: 'off', placeholder: 'Type your message', disabled: ui.sending || !!locked || out, 'aria-label': 'Message to your coach' });
+    var input = h('input', { type: 'text', id: 'pl-chat-input', class: 'pl-input', maxlength: '500', autocomplete: 'off', placeholder: 'Example: slower', disabled: ui.sending || !!locked || out, 'aria-label': 'Message to your coach' });
     var form = h('form', { class: 'pl-chat-form', id: 'pl-chat-form', onsubmit: function (e) { e.preventDefault(); var v = input.value; input.value = ''; send(v); } }, input,
       h('button', { type: 'submit', class: 'btn btn-primary pl-btn-small', id: 'pl-chat-send', disabled: ui.sending || !!locked || out }, 'Send'));
     var foot = locked === 'tutor_ended' ? ERR.tutor_ended({ tutorEndedOn: ui.endsOn }) : locked === 'no_purchase' ? ERR.no_purchase() : locked === 'tutor_off' ? ERR.tutor_off()
@@ -357,7 +361,7 @@
       else tail = h('div', { class: 'pl-locked pl-locked-inline', id: 'pl-locked-days' },
         h('p', null, h('strong', null, '🔒 ' + plural(rest.length, 'more study day') + ' in your plan'), ' with ' + plural(lessons, 'lesson') + ', up to ' + niceDate(rest[rest.length - 1].date, true) + '.'),
         h('p', { class: 'pl-muted' }, 'Self-Study opens the full plan, every lesson for life, and the coach for 90 days (up to 20 messages a day).'),
-        h('div', { class: 'pl-actions' }, h('a', { class: 'btn btn-success', href: BUY, id: 'pl-buy-days' }, 'Get Self-Study · $39 once'), h('a', { class: 'pl-link', href: '/index.html#access' }, 'I already bought it')));
+        h('div', { class: 'pl-actions' }, h('a', { class: 'btn btn-success', href: BUY, id: 'pl-buy-days' }, 'Get Self-Study · $39 once'), h('button', { type: 'button', class: 'pl-link pl-signin', onclick: signIn }, 'I already bought it. Sign in')));
     }
     return h('div', { class: 'card pl-card', id: 'pl-upcoming' }, h('h2', { class: 'pl-h2' }, paid ? 'Next days' : 'Your first ' + FREE_DAYS + ' days'), list, tail);
   }
