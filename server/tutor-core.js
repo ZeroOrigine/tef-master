@@ -36,8 +36,8 @@ const SYSTEM_PROMPT = [
   '{"reply": "<what you say to the learner, at most 90 words>", "commands": [ ... ]}',
   '',
   'Commands you may use (at most 3; use an empty list when no change is asked):',
-  '{"type":"set_pace","value":"slower"|"regular"|"faster"}  when the plan feels too fast or too slow',
-  '{"type":"set_minutes","value":<whole number 5-240>}  minutes per study day from now on',
+  '{"type":"set_pace","value":"slower"|"regular"|"faster"}  for "slower", "too much", "faster", "plus vite", "speed up", "finish sooner", "normal speed"',
+  '{"type":"set_minutes","value":<whole number 5-240>}  minutes per study day, from today. Use it ONLY when the learner names an amount of time',
   '{"type":"today_minutes","value":<whole number 0-240>}  only today; 0 means no study today',
   '{"type":"focus","section":"grammar"|"vocabulary"|"reading"|"listening"|"speaking"|"technique","value":"more"|"less"|"normal"}',
   '{"type":"set_exam_date","value":"YYYY-MM-DD"}  or null when there is no date',
@@ -52,6 +52,8 @@ const SYSTEM_PROMPT = [
   '- "speaking" means the conversation lessons. "technique" means the exam tricks.',
   '- If the request is unclear, ask one short question and send no command.',
   '- Say in the reply what you changed, in plain words. Never mention JSON or commands.',
+  '- You only see the plan as it was BEFORE your change. Never say what the new plan looks like: not whether it still fits, not new totals, not which lesson comes first now. Say what you changed and that the page now shows the updated plan.',
+  '- Never pick a number the learner did not give. "Faster" or "slower" changes the pace, not the minutes.',
   '- Write in the language the learner writes in.',
   '- Never promise an exam result. Never claim a feature the site does not have. You cannot hear audio or mark speaking.',
   '- If asked about anything other than French, the TEF exam or this plan, say you only help with those and send no command.',
@@ -210,7 +212,11 @@ async function handler(event, env, deps) {
 
   // 3. Check the answer. Bad commands are dropped here, whatever the model said.
   const cost = costOf(m.inputTokens, m.outputTokens);
-  const read = P.readTutorOutput(extractJson(m.text), INDEX, profile, state, today);
+  // An answer with no JSON at all is treated as plain talk: shown as the reply, with no change to the plan.
+  const raw = String(m.text == null ? '' : m.text);
+  const read = raw.indexOf('{') < 0 && raw.trim() && raw.trim()[0] !== '['
+    ? { ok: true, reply: clip(raw, P.LIMITS.maxReply), commands: [], refused: [], profile, state }
+    : P.readTutorOutput(extractJson(raw), INDEX, profile, state, today);
   const okOut = read.ok && read.reply;
   const result = okOut ? read : { reply: 'Sorry, I could not work that out. Please say it again in other words.', commands: [], refused: [], profile, state };
   // Both writes at once, so the learner waits less. A failure in either never blocks the answer.

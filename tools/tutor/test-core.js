@@ -21,7 +21,7 @@ function world(opts) {
     if (url.includes('api.anthropic.com')) {
       w.modelCalls++; const body = JSON.parse(init.body); w.modelPrompts.push(body);
       if (w.break.anthropic) return w.break.anthropic(res);
-      return res(200, { type: 'message', content: [{ type: 'text', text: opts.modelText || '{"reply":"ok","commands":[]}' }], usage: { input_tokens: 1500, output_tokens: 120 } });
+      return res(200, { type: 'message', content: [{ type: 'text', text: typeof opts.modelText === 'string' ? opts.modelText : '{"reply":"ok","commands":[]}' }], usage: { input_tokens: 1500, output_tokens: 120 } });
     }
     if (url.includes('/rest/v1/purchases')) {
       if (w.break.purchases) return res(500, {});
@@ -125,9 +125,16 @@ const J = (r) => JSON.parse(r.body);
   // ---- the model misbehaves ----
   w = world({ purchases: buyer(3900), modelText: 'Sure!\n```json\n{"reply":"OK","commands":[{"type":"set_minutes","value":45}]}\n```' });
   b = J(await core.handler(post(msg()), ENV, w.deps)); ok(b.profile.minutesPerDay === 45, 'JSON inside a code fence is still read');
-  w = world({ purchases: buyer(3900), modelText: 'I think you should study more.' });
+  w = world({ purchases: buyer(3900), modelText: 'What would you like me to change?  The pace, or the minutes?' });
   r = await core.handler(post(msg()), ENV, w.deps); b = J(r);
-  ok(r.statusCode === 200 && b.commands.length === 0 && /could not/.test(b.reply) && b.profile.pace === 'regular' && w.log[0].outcome === 'unreadable_answer', 'plain text answer: polite fallback, plan unchanged');
+  ok(r.statusCode === 200 && b.commands.length === 0 && b.reply === 'What would you like me to change? The pace, or the minutes?' && b.profile.pace === 'regular' && w.log[0].outcome === 'ok', 'plain text answer with no JSON: shown as the reply, plan unchanged');
+  for (const broken of ['{"reply":"cut off in the mid', 'Here you go: {reply: slower}', '{}', '[]', '', '   ']) {
+    w = world({ purchases: buyer(3900), modelText: broken });
+    r = await core.handler(post(msg()), ENV, w.deps); b = J(r);
+    ok(r.statusCode === 200 && b.commands.length === 0 && /could not/.test(b.reply) && b.profile.pace === 'regular' && w.log[0].outcome === 'unreadable_answer', 'broken answer (' + JSON.stringify(broken).slice(0, 22) + '): polite fallback, plan unchanged');
+  }
+  w = world({ purchases: buyer(3900), modelText: 'x'.repeat(4000) });
+  b = J(await core.handler(post(msg()), ENV, w.deps)); ok(b.reply.length === 1200 && b.commands.length === 0, 'very long plain answer is cut at 1,200 characters');
   w = world({ purchases: buyer(3900), modelText: '{"reply":"","commands":[{"type":"set_pace","value":"slower"}]}' });
   b = J(await core.handler(post(msg()), ENV, w.deps)); ok(b.commands.length === 0 && b.profile.pace === 'regular', 'empty reply: nothing is applied silently');
   w = world({ purchases: buyer(3900), modelText: '{"reply":"Done","commands":[{"type":"set_minutes","value":9999},{"type":"skip_unit","unitId":"grammar-99"},{"type":"delete_everything"},{"type":"set_pace","value":"faster"}]}' });
