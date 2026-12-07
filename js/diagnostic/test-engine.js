@@ -761,7 +761,7 @@ var TEFDiagnostic = {
 
     var fineprint = document.createElement('p');
     fineprint.style.cssText = 'color:rgba(255,255,255,0.4);font-size:0.75rem;margin-top:0.875rem;line-height:1.4;';
-    fineprint.textContent = "We'll also send you free TEF prep tips. No spam, unsubscribe anytime.";
+    fineprint.textContent = "We use your email to send your results. No spam.";
     modal.appendChild(fineprint);
 
     var skipLink = document.createElement('a');
